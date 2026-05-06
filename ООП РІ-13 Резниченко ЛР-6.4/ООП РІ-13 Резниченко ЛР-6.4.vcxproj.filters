@@ -18,9 +18,12 @@
     <ClCompile Include="ООП РІ-13 Резниченко ЛР-6.4.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Vector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="vector.h">
+    <ClInclude Include="Vector.h">
       <Filter>Source Files</Filter>
     </ClInclude>
   </ItemGroup>
